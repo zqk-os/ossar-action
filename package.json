@@ -1,6 +1,6 @@
 {
     "name": "ossar-action",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "Node dependencies for the OSSAR Action.",
     "scripts": {
         "test": "mocha"
