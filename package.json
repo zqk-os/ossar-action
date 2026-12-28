@@ -1,6 +1,6 @@
 {
     "name": "ossar-action",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "Node dependencies for the OSSAR Action.",
     "scripts": {
         "test": "mocha"
@@ -8,9 +8,12 @@
     "author": "Microsoft Corporation",
     "license": "",
     "dependencies": {
-        "@actions/core": "2.0.0",
-        "@actions/exec": "1.0.4",
-        "microsoft-security-devops-actions-toolkit": "1.4.1"
+        "@actions/core": "^3.1.0",
+        "@actions/exec": "^1.0.4",
+        "microsoft-security-devops-actions-toolkit": "^1.4.1"
+    },
+    "overrides": {
+        "@actions/core": "^3.1.0"
     },
     "devDependencies": {
         "@types/mocha": "^2.2.44",
