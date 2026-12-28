@@ -32,7 +32,7 @@ async function run() {
 
     args.push('--github');
 
-    await client.run(args, 'github/ossar-action');
+    await client.run(args, 'zqk-os/ossar-action');
 }
 
 run().catch((error) => core.setFailed(error));
