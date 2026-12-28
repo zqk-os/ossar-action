@@ -14,7 +14,7 @@ jobs:
     steps:
 
       # Checkout your code repository to scan
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7.0.1
 
         # Ensure a compatible version of dotnet is installed.
     # The [Microsoft Security DevOps CLI](https://aka.ms/msdo-nuget) is built with net6.0
@@ -33,6 +33,6 @@ jobs:
 
       # Upload results to the Security tab
     - name: Upload results to Security tab
-      uses: github/codeql-action/upload-sarif@v2
+      uses: github/codeql-action/upload-sarif@v4.39.7
       with:
         sarif_file: ${{ steps.ossar.outputs.sarifFile }}

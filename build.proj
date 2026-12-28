@@ -22,7 +22,7 @@
     </Target>
 
     <Target Name="Build" DependsOnTargets="Clean;NpmInstall">
-        <Message Text="Compiling github/ossar-action." />
+        <Message Text="Compiling zqk-os/ossar-action." />
         <Exec Command="npx tsc" WorkingDirectory="$(RepoDirectory)" />
     </Target>
 
