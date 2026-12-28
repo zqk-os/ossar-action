@@ -10,10 +10,12 @@
     "dependencies": {
         "@actions/core": "^3.1.0",
         "@actions/exec": "^1.0.4",
-        "microsoft-security-devops-actions-toolkit": "^1.4.1"
+        "microsoft-security-devops-actions-toolkit": "^1.4.1",
+        "lodash": "^18.1.0"
     },
     "overrides": {
-        "@actions/core": "^3.1.0"
+        "@actions/core": "^3.1.0",
+        "lodash": "^18.1.0"
     },
     "devDependencies": {
         "@types/mocha": "^2.2.44",
